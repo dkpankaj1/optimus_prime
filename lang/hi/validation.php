@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'confirmed' => ':attribute confirmation se match nahi kar raha.',
+    'date' => ':attribute sahi date honi chahiye.',
+    'different' => ':attribute aur :other alag hone chahiye.',
+    'email' => ':attribute sahi email address honi chahiye.',
+    'enum' => 'Chuna hua :attribute sahi nahi hai.',
+    'exists' => 'Chuna hua :attribute sahi nahi hai.',
+    'integer' => ':attribute ek number hona chahiye.',
+    'max' => [
+        'array' => ':attribute mein :max se zyada items nahi ho sakte.',
+        'file' => ':attribute ki size :max KB se zyada nahi ho sakti.',
+        'numeric' => ':attribute :max se bada nahi ho sakta.',
+        'string' => ':attribute :max characters se lamba nahi ho sakta.',
+    ],
+    'min' => [
+        'array' => ':attribute mein kam se kam :min items hone chahiye.',
+        'file' => ':attribute ki size kam se kam :min KB honi chahiye.',
+        'numeric' => ':attribute kam se kam :min hona chahiye.',
+        'string' => ':attribute kam se kam :min characters ka hona chahiye.',
+    ],
+    'numeric' => ':attribute ek number hona chahiye.',
+    'required' => ':attribute likhna zaroori hai.',
+    'string' => ':attribute text hona chahiye.',
+    'unique' => ':attribute pehle se hi use ho chuka hai.',
+    'attributes' => [
+        'amount' => 'amount',
+        'category' => 'category',
+        'description' => 'kharcha ka naam',
+        'email' => 'email',
+        'from_user_id' => 'from member',
+        'name' => 'naam',
+        'note' => 'note',
+        'paid_by_id' => 'kisne pay kiya',
+        'password' => 'password',
+        'role' => 'role',
+        'spent_on' => 'date',
+        'to_user_id' => 'to member',
+    ],
+];
